@@ -36,7 +36,6 @@ Prawdopodobieństwa:
 #### Wyniki 
 - Potrzebnych Generacji - 0 lub 1
 - Fitness najlepszej sieci - od -87 do -75
-![img.png](md files/proba1.png)
 #### Wnioski
 Osiągneliśmy zbieżność i zajęło nam to zero ewolucji topologii. Spróbujmy zmusić model do generacji dodatkowych warstw niewidzialnych.
 
@@ -69,7 +68,6 @@ Prawdopodobieństwa:
 #### Wyniki 
 - Potrzebnych Generacji - 2-10
 - Fitness najlepszej sieci - od -70 do -65
-![proba2.png](md files/proba2.png)
 #### Wnioski
 Mamy warstwę schowaną w niemal każdej symulacji. Osiągamy fitness level -70 do -65.
 Spróbujmy uzyskać sieć bez warstwy ukrytej przy pozostawieniu poziomu fitnessu. Zmniejszmy stopień 
@@ -104,7 +102,6 @@ Prawdopodobieństwa:
 #### Wyniki 
 - Potrzebnych Generacji - 0-3
 - Fitness najlepszej sieci - od -70 do -65
-![proba3.png](md files/proba3.png)
 #### Wnioski
 Mamy sukces. Spróbujmy teraz uzyskać jak najlepszy fitness
 
@@ -137,7 +134,6 @@ Prawdopodobieństwa:
 #### Wyniki 
 - Potrzebnych Generacji - 20+
 - Fitness najlepszej sieci - -60
-![proba4.png](md files/proba4.png)
 #### Wnioski
 Otrzymujemy dość dziwną topologię, ale skuteczną. Nie mamy też ukrytej warstwy.
 
